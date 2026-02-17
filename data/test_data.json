@@ -1,0 +1,7 @@
+{
+  "base_url": "https://test.orsetto.ch/en/signin",
+  "invalid_user": {
+    "email": "testinsider19+1@gmail.com",
+    "password": "Sifre123*"
+  }
+}
